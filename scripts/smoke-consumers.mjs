@@ -348,7 +348,7 @@ export { Shielded, HookUser, _ok };
   );
 
   run(
-    `npm install --no-fund --no-audit typescript@^5.8.0 @types/react@${typesSpec} @types/react-dom@${typesSpec}`,
+    `npm install --no-fund --no-audit "typescript@^5.8.0" "@types/react@${typesSpec}" "@types/react-dom@${typesSpec}"`,
     { cwd: dir }
   );
   run(`npx tsc -p tsconfig.json`, { cwd: dir });
